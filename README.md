@@ -32,7 +32,7 @@ No Lagom account yet? Start the 30-day free trial at https://uselagom.app.
 - Sign-in uses OAuth 2.1 with PKCE. Claude never sees your Lagom password.
 - Claude sees only your own team's data, with the permissions of your role in the team.
 - Claude receives what it reads from Lagom, and Anthropic handles it under your own agreement with them. Lagom stores only the connection (assistant name, dates) and the access keys in hashed form.
-- The connection ends when Claude disconnects, when you leave the team, or after 90 days without use.
+- The connection ends when Claude disconnects or after 90 days without use, and Claude loses access when you leave the team.
 
 Full details: [Privacy policy](https://uselagom.app/privacy) · [Terms](https://uselagom.app/terms).
 
@@ -46,4 +46,4 @@ The plugin files (this folder) are MIT licensed, see [LICENSE](LICENSE). The Lag
 
 ## Source
 
-This plugin is maintained in Lagom's private app repository and mirrored to https://github.com/Wojtas93/lagom-claude-plugin.
+This plugin is maintained in Lagom's private app repository and mirrored to https://github.com/Wojtas93/lagom-claude-plugin. The folder is copied as it is, marketplace file included; bump `version` in `.claude-plugin/plugin.json` with every change.
