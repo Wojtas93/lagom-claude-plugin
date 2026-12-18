@@ -21,6 +21,8 @@ claude plugin marketplace add Wojtas93/lagom-claude-plugin
 claude plugin install lagom@lagom-claude-plugin
 ```
 
+Or add only the connector: `claude mcp add --transport http lagom https://uselagom.app/mcp`.
+
 The first time a Lagom tool is used, Claude opens Lagom's sign-in page. Sign in and choose **Allow access**.
 
 No Lagom account yet? Start the 30-day free trial at https://uselagom.app.
@@ -44,4 +46,4 @@ The plugin files (this folder) are MIT licensed, see [LICENSE](LICENSE). The Lag
 
 ## Source
 
-This plugin is maintained in the Lagom app repository (`integrations/claude-plugin`) and mirrored to https://github.com/Wojtas93/lagom-claude-plugin.
+This plugin is maintained in Lagom's private app repository and mirrored to https://github.com/Wojtas93/lagom-claude-plugin.
