@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lagom": {
+      "type": "http",
+      "url": "https://uselagom.app/mcp"
+    }
+  }
+}

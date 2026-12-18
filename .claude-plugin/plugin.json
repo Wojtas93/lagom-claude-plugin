@@ -1,0 +1,27 @@
+{
+  "name": "lagom",
+  "displayName": "Lagom",
+  "version": "1.0.0",
+  "description": "Orders, production plan, recipes, costs and stock of small food producers, from Claude. Connects to your Lagom account.",
+  "author": {
+    "name": "Lagom",
+    "email": "contact@uselagom.app",
+    "url": "https://uselagom.app"
+  },
+  "homepage": "https://uselagom.app/blog/connect-lagom-to-claude-or-chatgpt",
+  "repository": "https://github.com/Wojtas93/lagom-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "food",
+    "bakery",
+    "production planning",
+    "recipe costing",
+    "orders",
+    "haccp"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://uselagom.app/blog/connect-lagom-to-claude-or-chatgpt",
+  "supportUrl": "https://uselagom.app/about",
+  "privacyPolicyUrl": "https://uselagom.app/privacy",
+  "termsOfServiceUrl": "https://uselagom.app/terms"
+}

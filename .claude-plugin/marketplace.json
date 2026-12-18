@@ -1,0 +1,15 @@
+{
+  "name": "lagom-claude-plugin",
+  "description": "Lagom: production planning, costing and orders for small food producers, in Claude.",
+  "owner": {
+    "name": "Lagom",
+    "email": "contact@uselagom.app"
+  },
+  "plugins": [
+    {
+      "name": "lagom",
+      "source": "./",
+      "description": "Orders, production plan, recipes, costs and stock of small food producers, from Claude."
+    }
+  ]
+}
