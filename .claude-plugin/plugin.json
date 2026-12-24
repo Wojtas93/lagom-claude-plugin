@@ -1,7 +1,7 @@
 {
   "name": "lagom",
   "displayName": "Lagom",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Orders, production plan, recipes, costs and stock of small food producers, from Claude. Connects to your Lagom account.",
   "author": {
     "name": "Lagom",
