@@ -32,7 +32,8 @@ No Lagom account yet? Start the 30-day free trial at https://uselagom.app.
 - Sign-in uses OAuth 2.1 with PKCE. Claude never sees your Lagom password.
 - Claude sees only your own team's data, with the permissions of your role in the team.
 - Claude receives what it reads from Lagom, and Anthropic handles it under your own agreement with them. Lagom stores only the connection (assistant name, dates) and the access keys in hashed form.
-- The connection ends when Claude disconnects or after 90 days without use, and Claude loses access when you leave the team.
+- You can end the connection at any time in Lagom: Settings, card **AI assistants**, **Disconnect**. The owner of the team can disconnect the assistants of every member.
+- The connection also ends when Claude disconnects or after 90 days without use, and Claude loses access when you leave the team.
 
 Full details: [Privacy policy](https://uselagom.app/privacy) · [Terms](https://uselagom.app/terms).
 
